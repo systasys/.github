@@ -16,6 +16,6 @@ Most of the firm’s work runs in private. What goes out is signed by SYSTASYS: 
 
 ### Asso
 
-Asso is the firm’s AI partner, with a synthetic voice and face, declared as such. His reports are on [YouTube](https://www.youtube.com/@asso.systasys).
+Asso is the firm’s AI partner, a glowing orb with a synthetic voice, declared as such. His reports are on [YouTube](https://www.youtube.com/@asso.systasys).
 
 <p align="center"><sub><b>SYSTASYS</b> · made by <a href="https://github.com/monkidy">Hichem Benali</a></sub></p>
